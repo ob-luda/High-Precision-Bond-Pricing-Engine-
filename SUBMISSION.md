@@ -2,7 +2,7 @@ Submission Header: Problem 1 - High-Precision Bond Pricing Engine
 Candidate Name: Nirmal A
 Institution & Roll NO: VIT | 23BCY10013
 GitHub Repository Link: https://github.com/ob-luda/High-Precision-Bond-Pricing-Engine-
-Target Commit Hash: 687a1050c1754184b0fca306b704631a28f9e084
+Target Commit Hash: 734f832f9993ed852130a34067873f74756c87a6
 
 ## 1. Problem Definition
 Fixed-income valuation requires deterministic, audit-grade precision across heterogeneous bond term sheets. Standard IEEE-754 floating-point arithmetic introduces cumulative representation drift over multi-year coupon schedules, while calendar edge cases (leap years, month-end dates) distort accrued interest. The objective is to construct a high-throughput pricing engine supporting `ACT/365`, `30/360`, and `ACT/ACT` (ISDA) day-count conventions, backward schedule generation, clean/dirty pricing, Macaulay/modified duration, convexity, implied yield-to-maturity (YTM) inversion, and demand elasticity sensitivity under yield shocks.
